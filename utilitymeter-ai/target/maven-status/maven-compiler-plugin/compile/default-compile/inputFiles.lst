@@ -1,0 +1,14 @@
+C:\Users\Administrator\Desktop\UtilityMeterAI\utilitymeter-ai\src\main\java\com\utilitymeter\App.java
+C:\Users\Administrator\Desktop\UtilityMeterAI\utilitymeter-ai\src\main\java\com\utilitymeter\CocoDatasetValidator.java
+C:\Users\Administrator\Desktop\UtilityMeterAI\utilitymeter-ai\src\main\java\com\utilitymeter\CocoDigitCropExtractor.java
+C:\Users\Administrator\Desktop\UtilityMeterAI\utilitymeter-ai\src\main\java\com\utilitymeter\DatabaseConnection.java
+C:\Users\Administrator\Desktop\UtilityMeterAI\utilitymeter-ai\src\main\java\com\utilitymeter\DatasetSplitter.java
+C:\Users\Administrator\Desktop\UtilityMeterAI\utilitymeter-ai\src\main\java\com\utilitymeter\DigitDatasetLoader.java
+C:\Users\Administrator\Desktop\UtilityMeterAI\utilitymeter-ai\src\main\java\com\utilitymeter\DigitNeuralNetwork.java
+C:\Users\Administrator\Desktop\UtilityMeterAI\utilitymeter-ai\src\main\java\com\utilitymeter\DigitTrainer.java
+C:\Users\Administrator\Desktop\UtilityMeterAI\utilitymeter-ai\src\main\java\com\utilitymeter\FraudDetector.java
+C:\Users\Administrator\Desktop\UtilityMeterAI\utilitymeter-ai\src\main\java\com\utilitymeter\MeterDatabase.java
+C:\Users\Administrator\Desktop\UtilityMeterAI\utilitymeter-ai\src\main\java\com\utilitymeter\MeterDigitTest.java
+C:\Users\Administrator\Desktop\UtilityMeterAI\utilitymeter-ai\src\main\java\com\utilitymeter\MeterDigitTrainer.java
+C:\Users\Administrator\Desktop\UtilityMeterAI\utilitymeter-ai\src\main\java\com\utilitymeter\MeterReadingPrototype.java
+C:\Users\Administrator\Desktop\UtilityMeterAI\utilitymeter-ai\src\main\java\com\utilitymeter\ModelLoadingTest.java
